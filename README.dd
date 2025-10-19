@@ -1,0 +1,8 @@
+BUILD
+docker-compose up -d --build
+
+MIGRATE
+docker-compose exec -T db sh -c 'mysql -uuser -ppassword test_task2' < test.sql
+
+LINK
+http://localhost:8008/
